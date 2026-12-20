@@ -7,6 +7,30 @@
 
 Official lightweight Python SDK for **Codex SMS** guest CDK SMS verification workflows ([shanma.store](https://shanma.store/)).
 
+## 中文说明：Codex SMS 是什么
+
+**Codex SMS（[shanma.store](https://shanma.store/?utm_source=github&utm_medium=referral&utm_campaign=sdk-readme)）是按次付费的海外手机号接码服务**，用来接收 OpenAI / Codex、Google / Gmail、Amazon、Discord 和 Facebook 的短信验证码。无需注册，也不用预充余额，支付宝付一单用一次。不写代码也能用：在官网购买后，到兑换页输入卡密即可取号收码。本仓库是它的官方 Python SDK。
+
+| 商品 | 价格 | 说明 |
+|---|---|---|
+| OpenAI / Codex 单次接码卡 | ¥9.99 | 收 1 次验证码 |
+| Google / Gmail 单次接码卡 | ¥9.99 | 收 1 次验证码，Google 审核更严 |
+| Amazon 单次接码卡 | ¥9.99 | 收 1 次验证码 |
+| Facebook 单次接码卡 | ¥9.99 | 收 1 次验证码 |
+| Discord 单次接码卡 | ¥6.99 | 收 1 次验证码 |
+| OpenAI / Google / Amazon / Discord 7 天专属号 | ¥29.99 | 同一号码 7 天内可多次收码，续期 ¥19.99（网页端使用，不在本 SDK 范围内） |
+
+价格核对日期：2026-12-20。实时价格和库存以[官网](https://shanma.store/?utm_source=github&utm_medium=referral&utm_campaign=sdk-readme)为准。
+
+- **付款方式**：支付宝、USDT（TRC20 / BEP20）。一次性卡密付款后不支持退款。
+- **收不到验证码怎么办**：收到验证码前，可在兑换页免费更换号码，不另收费。
+- **Codex 一般要换几个号**：按 2026 年 11 月 20 日至 12 月 19 日 232 张 Codex 单次卡统计：约一半第 1 个号码就收到验证码，73% 在 3 个以内，92% 在 10 个以内，平均约 3 个。每张卡最多可取 30 个号码，用满仍未收到，可联系客服继续协助换号。以上为历史统计，不保证每次结果相同。
+- **使用边界**：单次卡的号码只用于当次收码，不适合当作长期找回账号的手机号。收到短信不代表账号验证一定通过，结果由目标平台决定。Codex SMS 与上述平台没有隶属或合作关系。
+
+教程：[Codex 注册与手机验证](https://guide.shanma.store/news/codex-register-guide.html) · [OpenAI 收不到验证码排查](https://guide.shanma.store/news/openai-sms-verification.html) · [常见问题](https://guide.shanma.store/faq/)
+
+## About this SDK
+
 Built for developers and automation workflows interacting with single-use guest CDKs (`POST /api/guest/cdkeys/*`) with zero third-party runtime dependencies. (7-day rental/prolong cards `rent_7d` are operated via the web console and are outside the scope of this SDK.)
 
 ---
