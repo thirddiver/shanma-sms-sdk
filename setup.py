@@ -5,7 +5,7 @@ README = (Path(__file__).resolve().parent / "README.md").read_text(encoding="utf
 
 setup(
     name="codex-sms",
-    version="0.3.3",
+    version="0.3.4",
     description="Official Python SDK for Codex SMS verification and overseas mobile number services (https://shanma.store)",
     long_description=README,
     long_description_content_type="text/markdown",
@@ -13,6 +13,7 @@ setup(
     url="https://guide.shanma.store/",
     project_urls={
         "Documentation": "https://guide.shanma.store/",
+        "Verification Rules": "https://www.codex-sms.com/",
         "Service": "https://shanma.store/",
         "Source Code": "https://github.com/thirddiver/shanma-sms-sdk",
         "Issue Tracker": "https://github.com/thirddiver/shanma-sms-sdk/issues",

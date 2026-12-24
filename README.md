@@ -3,7 +3,7 @@
 [![CI](https://github.com/thirddiver/shanma-sms-sdk/actions/workflows/ci.yml/badge.svg)](https://github.com/thirddiver/shanma-sms-sdk/actions)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
 [![Python Version](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/downloads/)
-[![Version](https://img.shields.io/badge/version-0.3.3-green.svg)](https://github.com/thirddiver/shanma-sms-sdk)
+[![Version](https://img.shields.io/badge/version-0.3.4-green.svg)](https://github.com/thirddiver/shanma-sms-sdk)
 
 Official lightweight Python SDK for **Codex SMS** guest CDK SMS verification workflows ([shanma.store](https://shanma.store/)).
 
@@ -27,7 +27,7 @@ Official lightweight Python SDK for **Codex SMS** guest CDK SMS verification wor
 - **Codex 一般要换几个号**：按 2026 年 11 月 20 日至 12 月 19 日 232 张 Codex 单次卡统计：约一半第 1 个号码就收到验证码，73% 在 3 个以内，92% 在 10 个以内，平均约 3 个。每张卡最多可取 30 个号码，用满仍未收到，可联系客服继续协助换号。以上为历史统计，不保证每次结果相同。
 - **使用边界**：单次卡的号码只用于当次收码，不适合当作长期找回账号的手机号。收到短信不代表账号验证一定通过，结果由目标平台决定。Codex SMS 与上述平台没有隶属或合作关系。
 
-教程：[Codex 注册与手机验证](https://guide.shanma.store/news/codex-register-guide.html) · [OpenAI 收不到验证码排查](https://guide.shanma.store/news/openai-sms-verification.html) · [常见问题](https://guide.shanma.store/faq/)
+教程：[平台规则与排障指南 (codex-sms.com)](https://www.codex-sms.com/) · [Codex 接码平台怎么选](https://www.codex-sms.com/codex-sms-platform/) · [Codex 注册与手机验证](https://guide.shanma.store/news/codex-register-guide.html) · [OpenAI 收不到验证码排查](https://guide.shanma.store/news/openai-sms-verification.html) · [常见问题](https://guide.shanma.store/faq/)
 
 ## About this SDK
 
@@ -56,7 +56,7 @@ pip install codex-sms
 Or install the tagged release directly via git:
 
 ```bash
-pip install git+https://github.com/thirddiver/shanma-sms-sdk.git@v0.3.3
+pip install git+https://github.com/thirddiver/shanma-sms-sdk.git@v0.3.4
 ```
 
 Or install from local source:
@@ -197,7 +197,7 @@ python -m unittest discover -s tests -v
 
 ## Verification Guides & Historical Line-Type Notes
 
-Core troubleshooting and verification boundary documentation is published at **[guide.shanma.store](https://guide.shanma.store/)**:
+Core troubleshooting and verification boundary documentation is published at **[guide.shanma.store](https://guide.shanma.store/)**, with public platform-rule checks and troubleshooting guides maintained at **[www.codex-sms.com](https://www.codex-sms.com/)** ([Codex SMS platform selection](https://www.codex-sms.com/codex-sms-platform/) · [SMSPool](https://www.codex-sms.com/smspool-guide/) · [5sim](https://www.codex-sms.com/5sim-guide/) · [HeroSMS](https://www.codex-sms.com/herosms-guide/) · [Grizzly SMS](https://www.codex-sms.com/grizzlysms-guide/)).
 
 | Topic | Documentation |
 |---|---|
@@ -223,6 +223,7 @@ Core troubleshooting and verification boundary documentation is published at **[
 ## Links & Resources
 
 - Official Service & Catalog: [shanma.store](https://shanma.store/)
+- Platform Rules & Troubleshooting Guides: [www.codex-sms.com](https://www.codex-sms.com/)
 - Verification Guides: [guide.shanma.store](https://guide.shanma.store/)
 - Issue Tracker: [GitHub Issues](https://github.com/thirddiver/shanma-sms-sdk/issues)
 
