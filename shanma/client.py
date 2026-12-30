@@ -181,7 +181,7 @@ class CodexSmsClient:
     """
 
     DEFAULT_BASE_URL = "https://shanma.store"
-    VERSION = "0.3.5"
+    VERSION = "0.3.6"
 
     def __init__(
         self,
